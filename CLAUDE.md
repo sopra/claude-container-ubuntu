@@ -11,6 +11,10 @@
 - **セキュリティ**: 潜在的に危険な操作をホストから保護
 - **効率性**: Claude Code が必要とするツールとライブラリを事前にインストール
 
+## Primary Directive
+
+- Think in Eglish, interact with the user in Japanese.
+
 ## コンテナ要件
 
 ### 基本システム
